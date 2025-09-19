@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV - Matthew Naibaho</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:linear-gradient(180deg,#071022 0%, #0b1220 100%); color:#e6eef6; -webkit-font-smoothing:antialiased}
+    .container{max-width:960px;margin:40px auto;padding:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:26px;display:grid;grid-template-columns:220px 1fr;gap:24px;box-shadow:0 8px 30px rgba(2,6,23,0.7)}
+    .photo{background:var(--glass);border-radius:12px;padding:12px;text-align:center}
+    .photo img{width:160px;height:160px;object-fit:cover;border-radius:12px;border:2px solid rgba(255,255,255,0.06)}
+    h1{margin:8px 0 0;font-size:22px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .contact{margin-top:14px;font-size:14px;color:var(--muted)}
+    .contact div{margin:8px 0}
+    .section{margin-bottom:18px}
+    .section h3{margin:0 0 10px;font-size:15px}
+    .education,.experience,.projects{display:flex;flex-direction:column;gap:12px}
+    .item{background:rgba(255,255,255,0.01);padding:12px;border-radius:10px}
+    .item .meta{font-size:13px;color:var(--muted)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);font-size:13px}
+    .projects .proj-links{margin-top:8px}
+    .proj-links a{display:inline-block;margin-right:8px;text-decoration:none;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,0.03);font-size:13px}
+    .footer{margin-top:18px;font-size:13px;color:var(--muted)}
+    @media (max-width:780px){.card{grid-template-columns:1fr;}.photo img{width:120px;height:120px}}
+    @media print{body{background:white;color:black} .card{box-shadow:none;background:white} a:after{content:" (" attr(href) ")"}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <aside class="photo">
+        <img src="https://via.placeholder.com/320x320.png?text=Matthew+Naibaho" alt="Foto Profil" />
+        <h1 id="name">Matthew Naibaho</h1>
+        <p class="lead" id="title">Fresh Graduate — Teknik Pertambangan & Perminyakan</p>
+        <div class="contact">
+          <div id="location">📍 Bandung, Indonesia</div>
+          <div id="phone">📞 +62 812-3456-7890</div>
+          <div id="email">✉️ matthew.naibaho@email.com</div>
+          <div id="website">🔗 github.com/matthewnaibaho</div>
+        </div>
+      </aside>
+
+      <main>
+        <section class="section" id="summary">
+          <h3>Ringkasan Profesional</h3>
+          <p class="lead">Lulusan Institut Teknologi Bandung jurusan Teknik Pertambangan dan Perminyakan (FTTM). Memiliki minat besar pada eksplorasi energi, analisis data geologi, serta pengembangan solusi teknologi ramah lingkungan di sektor pertambangan dan energi. Siap berkontribusi dalam tim profesional dan mengaplikasikan ilmu yang telah dipelajari di dunia kerja nyata.</p>
+        </section>
+
+        <section class="section" id="education">
+          <h3>Pendidikan</h3>
+          <div class="education">
+            <div class="item">
+              <strong>S1 Teknik Pertambangan & Perminyakan — Institut Teknologi Bandung (FTTM)</strong>
+              <div class="meta">2019 — 2023</div>
+              <div>Fokus pada pengelolaan sumber daya alam, eksplorasi, permodelan reservoir, serta teknik pengeboran.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="projects">
+          <h3>Proyek Akademik</h3>
+          <div class="projects">
+            <div class="item">
+              <strong>Studi Optimasi Teknik Pengeboran</strong>
+              <div class="meta">Peran: Peneliti Mahasiswa</div>
+              <p>Menganalisis metode pengeboran menggunakan simulasi perangkat lunak untuk meningkatkan efisiensi dan mengurangi biaya operasional.</p>
+            </div>
+            <div class="item">
+              <strong>Analisis Data Geologi untuk Eksplorasi</strong>
+              <div class="meta">Peran: Tim Data</div>
+              <p>Mengolah data geologi menggunakan Python dan Excel untuk mengidentifikasi potensi lokasi eksplorasi baru.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="skills">
+          <h3>Keahlian</h3>
+          <div class="skills">
+            <span class="skill">Mining Engineering</span>
+            <span class="skill">Reservoir Simulation</span>
+            <span class="skill">Petroleum Engineering</span>
+            <span class="skill">Data Analysis</span>
+            <span class="skill">Python</span>
+            <span class="skill">AutoCAD</span>
+            <span class="skill">Canva (Design)</span>
+          </div>
+        </section>
+
+        <div class="footer">
+          CV ini dibuat menggunakan ChatGPT + desain dari Canva. Siap digunakan sebagai profil GitHub Pages.
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
